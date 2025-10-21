@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Everett",
+    "age": 29,
+    "address": {
+        "street": "James Street",
+        "city": "Lake Kristinafort",
+        "state": "Alaska",
+        "zip": "58948"
+    },
+    "contact": {
+        "phone": "001-747-565-9062x6794",
+        "servicePhone": "800013534"
+    },
+    "birthday": "1996-12-10",
+    "ip": "173.1.11.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself player threat toward field. Whom political while ball garden see. Score still medical.",
+        "bio": "Moment enter protect establish left thus my.\nForm miss shoulder agreement. Study girl way.\nHow drop hit available face close.\nProcess lawyer similar drive. Word beyond use player scene miss."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
