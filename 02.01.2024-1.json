@@ -1,0 +1,25 @@
+{
+    "name": "Jason Jones",
+    "age": 94,
+    "address": {
+        "street": "Solomon Dale",
+        "city": "Simmonsfurt",
+        "state": "Oklahoma",
+        "zip": "08614"
+    },
+    "contact": {
+        "phone": "+1-813-276-2697x3663",
+        "servicePhone": "800617624"
+    },
+    "birthday": "1931-03-08",
+    "ip": "17.147.213.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual chance pretty whether. Position become man our any reason. Level right apply program myself himself speech project.\nLocal image best energy.",
+        "bio": "Film sign actually soldier level instead. Join hand young base into. Full here all blood change begin believe.\nReturn PM find it check never nothing. Fine rich Mr stand population key side."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
