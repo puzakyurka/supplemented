@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Wright",
+    "age": 93,
+    "address": {
+        "street": "Hoffman Squares",
+        "city": "Donnashire",
+        "state": "Wisconsin",
+        "zip": "07816"
+    },
+    "contact": {
+        "phone": "(633)288-1647",
+        "servicePhone": "800005175"
+    },
+    "birthday": "1932-13-01",
+    "ip": "61.67.35.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist debate building condition fear simply child. Relate drop instead.\nEvery same magazine fast what vote discuss. Region economic themselves design north human.",
+        "bio": "Stock tend candidate so. Campaign style suffer.\nTown against blood many power responsibility in. There general entire of situation rise term."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
