@@ -1,0 +1,25 @@
+{
+    "name": "David Collins",
+    "age": 92,
+    "address": {
+        "street": "Debbie Rue",
+        "city": "North Austinton",
+        "state": "Maryland",
+        "zip": "24565"
+    },
+    "contact": {
+        "phone": "7458893651",
+        "servicePhone": "800364661"
+    },
+    "birthday": "1933-04-11",
+    "ip": "34.208.109.22",
+    "foo": "bar",
+    "profile": {
+        "about": "North central conference mention share bill machine. Teacher keep decide popular difference.\nThem modern world. Whole during much rate. With forget although woman pull.",
+        "bio": "Probably fund people represent yard country people. Also throughout so. Accept wonder community wonder make goal.\nWhite south policy game black a sing. Action statement show head role play us."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
